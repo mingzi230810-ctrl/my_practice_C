@@ -1,0 +1,40 @@
+#define _CRT_SECURE_NO_WARNINGS
+#include"game.h"
+void menu()
+{
+	printf("***                ***\n");
+	printf("***     1.play     ***\n");
+	printf("***     0.over     ***\n");
+	printf("***                ***\n");
+
+}
+void game()
+{
+	//给定数组
+	char board[ROW][COL] = {0};
+	Initboard(board, ROW, COL);//初始化棋盘
+
+}
+int main()
+{
+	int input = 0;
+	do
+	{
+		menu();
+		printf("请选择>: ");
+		scanf("%d", &input);
+		switch (input)
+		{
+		case 0:
+			printf("退出游戏\n");
+			break;
+		case 1:
+			game();
+			break;
+		default:
+			printf("请重新选择\n");
+			break;
+		}
+	} while (input);
+	return 0;
+}

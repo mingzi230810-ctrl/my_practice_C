@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C\\C.practice\\Gemini.0\\GestureParticles\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C27CC7D5-A9C0-48E2-AC00-3E4EFA162872}|GestureParticles\\GestureParticles.csproj|d:\\c\\c.practice\\gemini.0\\gestureparticles\\gestureparticles\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C27CC7D5-A9C0-48E2-AC00-3E4EFA162872}|GestureParticles\\GestureParticles.csproj|solutionrelative:gestureparticles\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C27CC7D5-A9C0-48E2-AC00-3E4EFA162872}|GestureParticles\\GestureParticles.csproj|d:\\c\\c.practice\\gemini.0\\gestureparticles\\gestureparticles\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C27CC7D5-A9C0-48E2-AC00-3E4EFA162872}|GestureParticles\\GestureParticles.csproj|solutionrelative:gestureparticles\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C27CC7D5-A9C0-48E2-AC00-3E4EFA162872}|GestureParticles\\GestureParticles.csproj|d:\\c\\c.practice\\gemini.0\\gestureparticles\\gestureparticles\\gestureparticles.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C27CC7D5-A9C0-48E2-AC00-3E4EFA162872}|GestureParticles\\GestureParticles.csproj|solutionrelative:gestureparticles\\gestureparticles.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\C\\C.practice\\Gemini.0\\GestureParticles\\GestureParticles\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "GestureParticles\\wwwroot\\index.html",
+              "ToolTip": "D:\\C\\C.practice\\Gemini.0\\GestureParticles\\GestureParticles\\wwwroot\\index.html",
+              "RelativeToolTip": "GestureParticles\\wwwroot\\index.html",
+              "ViewState": "AgIAAHcBAAAAAAAAAAAAAIcBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-30T15:28:47.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GestureParticles",
+              "DocumentMoniker": "D:\\C\\C.practice\\Gemini.0\\GestureParticles\\GestureParticles\\GestureParticles.csproj",
+              "RelativeDocumentMoniker": "GestureParticles\\GestureParticles.csproj",
+              "ToolTip": "D:\\C\\C.practice\\Gemini.0\\GestureParticles\\GestureParticles\\GestureParticles.csproj",
+              "RelativeToolTip": "GestureParticles\\GestureParticles.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T15:27:00.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C\\C.practice\\Gemini.0\\GestureParticles\\GestureParticles\\Program.cs",
+              "RelativeDocumentMoniker": "GestureParticles\\Program.cs",
+              "ToolTip": "D:\\C\\C.practice\\Gemini.0\\GestureParticles\\GestureParticles\\Program.cs",
+              "RelativeToolTip": "GestureParticles\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:23:20.482Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

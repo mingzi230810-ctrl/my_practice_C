@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\a_Study\\C\\C.practice1.0\\Operator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8F81BF-C2FC-4F7A-9EFC-F975CA8A10A3}|Operator\\Operator.vcxproj|D:\\a_Study\\C\\C.practice1.0\\Operator\\Operator\\2025.12.16.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CD8F81BF-C2FC-4F7A-9EFC-F975CA8A10A3}|Operator\\Operator.vcxproj|solutionrelative:Operator\\2025.12.16.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "2025.12.16.cpp",
+              "DocumentMoniker": "D:\\a_Study\\C\\C.practice1.0\\Operator\\Operator\\2025.12.16.cpp",
+              "RelativeDocumentMoniker": "Operator\\2025.12.16.cpp",
+              "ToolTip": "D:\\a_Study\\C\\C.practice1.0\\Operator\\Operator\\2025.12.16.cpp*",
+              "RelativeToolTip": "Operator\\2025.12.16.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-16T13:30:59.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

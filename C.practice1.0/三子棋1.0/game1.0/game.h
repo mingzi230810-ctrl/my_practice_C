@@ -1,0 +1,25 @@
+#pragma once
+#include <stdio.h>
+#define ROW 3
+#define COL 3
+//初始化棋盘
+void Initboard(char board[ROW][COL], int row, int col);
+
+//打印棋盘
+
+
+//玩家下棋
+
+
+//判断输赢
+
+
+//打印棋盘
+
+
+//电脑下棋
+
+
+//判断输赢
+
+//打印棋盘

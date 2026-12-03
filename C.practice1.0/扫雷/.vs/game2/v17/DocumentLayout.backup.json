@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\a_Study\\C\\C.practice\\game2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23D7D632-3135-4BDF-87E0-053AAC6EB4B1}|game2\\game2.vcxproj|D:\\a_Study\\C\\C.practice\\game2\\game2\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{23D7D632-3135-4BDF-87E0-053AAC6EB4B1}|game2\\game2.vcxproj|solutionrelative:game2\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23D7D632-3135-4BDF-87E0-053AAC6EB4B1}|game2\\game2.vcxproj|D:\\a_Study\\C\\C.practice\\game2\\game2\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{23D7D632-3135-4BDF-87E0-053AAC6EB4B1}|game2\\game2.vcxproj|solutionrelative:game2\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23D7D632-3135-4BDF-87E0-053AAC6EB4B1}|game2\\game2.vcxproj|D:\\a_Study\\C\\C.practice\\game2\\game2\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{23D7D632-3135-4BDF-87E0-053AAC6EB4B1}|game2\\game2.vcxproj|solutionrelative:game2\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "game.h",
+              "DocumentMoniker": "D:\\a_Study\\C\\C.practice\\game2\\game2\\game.h",
+              "RelativeDocumentMoniker": "game2\\game.h",
+              "ToolTip": "D:\\a_Study\\C\\C.practice\\game2\\game2\\game.h",
+              "RelativeToolTip": "game2\\game.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-09T13:19:09.785Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "game.c",
+              "DocumentMoniker": "D:\\a_Study\\C\\C.practice\\game2\\game2\\game.c",
+              "RelativeDocumentMoniker": "game2\\game.c",
+              "ToolTip": "D:\\a_Study\\C\\C.practice\\game2\\game2\\game.c",
+              "RelativeToolTip": "game2\\game.c",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-12-09T13:18:59.922Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.c",
+              "DocumentMoniker": "D:\\a_Study\\C\\C.practice\\game2\\game2\\test.c",
+              "RelativeDocumentMoniker": "game2\\test.c",
+              "ToolTip": "D:\\a_Study\\C\\C.practice\\game2\\game2\\test.c",
+              "RelativeToolTip": "game2\\test.c",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-12-09T13:18:44.745Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
