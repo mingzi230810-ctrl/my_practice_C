@@ -1,3 +1,0 @@
-﻿  函数.c
-D:\C\C.practice\function\2025.11.7\2025.11.6\函数.c(357,12): warning C4013: “strlen”未定义；假设外部返回 int
-  2025.11.6.vcxproj -> D:\C\C.practice\function\2025.11.7\x64\Debug\2025.11.6.exe

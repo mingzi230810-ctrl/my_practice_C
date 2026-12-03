@@ -1,0 +1,17 @@
+# Visual Studio 生成的文件
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.recipe
+*.exe
+
+# 改动前的备份（原始代码已由第一次提交保存）
+_backup_*/
