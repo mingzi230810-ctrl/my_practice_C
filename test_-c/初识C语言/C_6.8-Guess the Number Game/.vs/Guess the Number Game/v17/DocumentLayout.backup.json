@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\a_Study\\code\\test_-c\\\u521D\u8BC6C\u8BED\u8A00\\C_6.8-Guess the Number Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42952AB4-F419-427F-A542-FE73E2234857}|Guess the Number Game\\Guess the Number Game.vcxproj|D:\\a_Study\\code\\test_-c\\\u521D\u8BC6C\u8BED\u8A00\\C_6.8-Guess the Number Game\\Guess the Number Game\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{42952AB4-F419-427F-A542-FE73E2234857}|Guess the Number Game\\Guess the Number Game.vcxproj|solutionrelative:Guess the Number Game\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.c",
+              "DocumentMoniker": "D:\\a_Study\\code\\test_-c\\\u521D\u8BC6C\u8BED\u8A00\\C_6.8-Guess the Number Game\\Guess the Number Game\\test.c",
+              "RelativeDocumentMoniker": "Guess the Number Game\\test.c",
+              "ToolTip": "D:\\a_Study\\code\\test_-c\\\u521D\u8BC6C\u8BED\u8A00\\C_6.8-Guess the Number Game\\Guess the Number Game\\test.c",
+              "RelativeToolTip": "Guess the Number Game\\test.c",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-06-07T13:42:55.338Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

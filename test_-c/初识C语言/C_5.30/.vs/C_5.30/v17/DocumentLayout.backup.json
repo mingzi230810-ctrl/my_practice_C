@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\a_Study\\C2026\\\u521D\u8BC6C\u8BED\u8A00\\C_5.30\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97C4B390-48C9-4C15-8076-D1C48E6A1E62}|C_5.30\\C_5.30.vcxproj|D:\\a_Study\\C2026\\\u521D\u8BC6C\u8BED\u8A00\\C_5.30\\C_5.30\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{97C4B390-48C9-4C15-8076-D1C48E6A1E62}|C_5.30\\C_5.30.vcxproj|solutionrelative:C_5.30\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.c",
+              "DocumentMoniker": "D:\\a_Study\\C2026\\\u521D\u8BC6C\u8BED\u8A00\\C_5.30\\C_5.30\\test.c",
+              "RelativeDocumentMoniker": "C_5.30\\test.c",
+              "ToolTip": "D:\\a_Study\\C2026\\\u521D\u8BC6C\u8BED\u8A00\\C_5.30\\C_5.30\\test.c",
+              "RelativeToolTip": "C_5.30\\test.c",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-05-30T10:53:50.471Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

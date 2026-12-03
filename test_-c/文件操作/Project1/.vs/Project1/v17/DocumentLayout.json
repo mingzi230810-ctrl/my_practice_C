@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\a_Study\\code\\test_-c\\\u6587\u4EF6\u64CD\u4F5C\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AB134A-7F59-4B2A-B8C4-79C058774772}|Project1\\Project1.vcxproj|D:\\a_Study\\code\\test_-c\\\u6587\u4EF6\u64CD\u4F5C\\Project1\\Project1\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F5AB134A-7F59-4B2A-B8C4-79C058774772}|Project1\\Project1.vcxproj|solutionrelative:Project1\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AB134A-7F59-4B2A-B8C4-79C058774772}|Project1\\Project1.vcxproj|D:\\a_Study\\code\\test_-c\\\u6587\u4EF6\u64CD\u4F5C\\Project1\\Project1\\test.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F5AB134A-7F59-4B2A-B8C4-79C058774772}|Project1\\Project1.vcxproj|solutionrelative:Project1\\test.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "test.txt",
+              "DocumentMoniker": "D:\\a_Study\\code\\test_-c\\\u6587\u4EF6\u64CD\u4F5C\\Project1\\Project1\\test.txt",
+              "RelativeDocumentMoniker": "Project1\\test.txt",
+              "ToolTip": "D:\\a_Study\\code\\test_-c\\\u6587\u4EF6\u64CD\u4F5C\\Project1\\Project1\\test.txt",
+              "RelativeToolTip": "Project1\\test.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-19T11:42:55.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.c",
+              "DocumentMoniker": "D:\\a_Study\\code\\test_-c\\\u6587\u4EF6\u64CD\u4F5C\\Project1\\Project1\\test.c",
+              "RelativeDocumentMoniker": "Project1\\test.c",
+              "ToolTip": "D:\\a_Study\\code\\test_-c\\\u6587\u4EF6\u64CD\u4F5C\\Project1\\Project1\\test.c",
+              "RelativeToolTip": "Project1\\test.c",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAPsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-12T08:24:08.182Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
