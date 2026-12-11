@@ -148,13 +148,7 @@
 
 
 //Ä£ÄâÊµÏÖstrlen
-#include<stdio.h>
-
-
-
-
-
-
+//#include<stdio.h>
 //size_t my_strlen(char* p)
 //{
 //	int count = 0;
