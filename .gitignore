@@ -1,7 +1,32 @@
-﻿x64/
+﻿
+# 已有的 (保留)
+x64/
 Debug/
 *.tlog
 *.lastbuildstate
 *.log
 *.idb
 *.pdb
+
+# 补充：编译输出目录
+Release/
+build/
+out/
+
+# 补充：编译中间文件
+*.obj
+*.ilk
+*.exp
+*.exe
+
+# 补充：Visual Studio 个人配置文件
+.vs/
+*.user
+*.suo
+*.sdf
+ipch/
+
+# 补充：系统及编辑器缓存
+Thumbs.db
+.DS_Store
+.vscode/
